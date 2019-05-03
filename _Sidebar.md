@@ -1,4 +1,3 @@
-# My menu
 * [Home][home]
 * [Setup][setup]
 * [LogLevels][logslevel]
