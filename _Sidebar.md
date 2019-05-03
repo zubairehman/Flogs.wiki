@@ -6,6 +6,7 @@
 * [Timestamp Format][timestampformat]
 * [Export Filters][exportfilters]
 * [Encryption Support][encryptionsupport]
+* [Filters][filters]
 
 [home]: https://github.com/zubairehman/Flogs/wiki/Home
 [setup]: https://github.com/zubairehman/Flogs/wiki/Setup
@@ -15,3 +16,4 @@
 [timestampformat]: https://github.com/zubairehman/Flogs/wiki/TImestamp-Format
 [exportfilters]: https://github.com/zubairehman/Flogs/wiki/Export-Filters
 [encryptionsupport]: https://github.com/zubairehman/Flogs/wiki/Encryption-Support
+[filters]: https://github.com/zubairehman/Flogs/wiki/Filters
