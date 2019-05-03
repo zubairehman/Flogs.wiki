@@ -10,7 +10,6 @@ There are some predefined data log types that can be used along with custom type
 ```
 
 ### Usage
-**Data Logs**
 
 ```dart
     FLog.logThis(
