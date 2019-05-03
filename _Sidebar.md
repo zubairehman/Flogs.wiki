@@ -7,6 +7,6 @@
 
 [home]: https://github.com/zubairehman/Flogs/wiki/Home
 [setup]: https://github.com/zubairehman/Flogs/wiki/Setup
-[logslevel]: https://github.com/zubairehman/Flogs/wiki/LogLevels
-[datalogstypes]: https://github.com/zubairehman/Flogs/wiki/DataLogsTypes
+[logslevel]: https://github.com/zubairehman/Flogs/wiki/Log-Levels
+[datalogstypes]: https://github.com/zubairehman/Flogs/wiki/Data-Logs-Types
 [logformatting]: https://github.com/zubairehman/Flogs/wiki/Log-Formatting
