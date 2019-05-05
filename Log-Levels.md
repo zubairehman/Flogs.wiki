@@ -12,49 +12,45 @@ To save logs, simply call any of the method mentioned below:
 **1. Simple Info Log**
 
 ```dart
-    FLog.logThis(
-      className: "HomePage",
-      methodName: "_buildRow1",
-      text: "My log",
-      type: LogLevel.INFO);
+    FLog.info(
+      className: "HomePage", // This is optional if not provided, then it will automatically be taken by getting calling class
+      methodName: "_buildRow1", // This is optional if not provided, then it will automatically be taken by getting calling meth
+      text: "My log");
 ```
 
 **2. Simple Warning Log**
 
 ```dart
-    FLog.logThis(
-      className: "HomePage",
-      methodName: "_buildRow1",
-      text: "My log",
-      type: LogLevel.WARNING);
+    FLog.warning(
+      className: "HomePage", // This is optional if not provided, then it will automatically be taken by getting calling class
+      methodName: "_buildRow1", // This is optional if not provided, then it will automatically be taken by getting calling meth
+      text: "My log");
 ```
 
 **3. Error Log**
 
 ```dart
-    FLog.logThis(
-      className: "HomePage",
-      methodName: "_buildRow1",
-      text: "My log",
-      type: LogLevel.ERROR);
+    FLog.error(
+      className: "HomePage", // This is optional if not provided, then it will automatically be taken by getting calling class
+      methodName: "_buildRow1", // This is optional if not provided, then it will automatically be taken by getting calling meth
+      text: "My log");
 ```
 
 **4. Severe Log**
 
 ```dart
-    FLog.logThis(
-      className: "HomePage",
-      methodName: "_buildRow1",
-      text: "My log",
-      type: LogLevel.SEVERE);
+    FLog.severe(
+      className: "HomePage", // This is optional if not provided, then it will automatically be taken by getting calling class
+      methodName: "_buildRow1", // This is optional if not provided, then it will automatically be taken by getting calling meth
+      text: "My log");
 ```
 
 **5. Exception Log**
 
 ```dart
     FLog.logThis(
-      className: "HomePage",
-      methodName: "_buildRow1",
+      className: "HomePage", // This is optional if not provided, then it will automatically be taken by getting calling class
+      methodName: "_buildRow1", // This is optional if not provided, then it will automatically be taken by getting calling meth
       text: "My log",
       type: LogLevel.SEVERE, 
       exception: Exception("This is an Exception!"));
@@ -64,8 +60,8 @@ To save logs, simply call any of the method mentioned below:
 
 ```dart
     FLog.logThis(
-      className: "HomePage",
-      methodName: "_buildRow1",
+      className: "HomePage", // This is optional if not provided, then it will automatically be taken by getting calling class
+      methodName: "_buildRow1", // This is optional if not provided, then it will automatically be taken by getting calling meth
       text: "My log",
       type: LogLevel.SEVERE,
       dataLogType: DataLogType.DEVICE.toString());
