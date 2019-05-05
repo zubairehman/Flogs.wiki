@@ -9,7 +9,7 @@ Add this to your package's pubspec.yaml file:
 
 ```
 dependencies:
-  f_logs: ^0.0.2
+  f_logs: ^1.1.0
 ```
 
 **2. Install it**
@@ -66,6 +66,19 @@ Log files are exported on storage directory so it's very important to add these 
 Configuration
 -------------
 FLogs can be configured by calling `FLog.applyConfigurations(config);` method and passing a configuration object as shown below:
+
+### Example 1
+
+```
+LogsConfig config = FLog.getDefaultConfigurations()
+  ..isDevelopmentDebuggingEnabled = true
+  ..timestampFormat = TimestampFormat.TIME_FORMAT_FULL_2;
+
+FLog.applyConfigurations(config);
+```
+
+### Example 2
+
 ```
 LogsConfig config = LogsConfig()
     ..isDebuggable = true
