@@ -30,4 +30,18 @@ FLog.logThis(
       type: LogLevel.SEVERE,
       dataLogType: DataLogType.DEVICE.toString());
 ````
-
+# Logs Configuration
+|              Name             | Default Value                 | Description                                                           |
+|:-----------------------------:|-------------------------------|-----------------------------------------------------------------------|
+| isDebuggable                  | true                          | To see output in Logcat                                               |
+| customClosingDivider          | ""                            | Custom formatting closing character                                   |
+| customOpeningDivider          | ""                            | Custom formatting opening character                                   |
+| csvDelimiter                  | ", "                          | Delimiter required only for FormatType.CSV                            |
+| isLogEnabled                  | true                          | If this flag is false, no logging will be done                        |
+| encryptionEnabled             | false                         | If true, encryption will be applied on logs                           |
+| encryptionKey                 | ""                            | Key used for encryption/decryption                                    |
+| formatType                    | FormatType.FORMAT_CURLY       | Default log formating i.e, {String}                                   |
+| logLevelsEnabled              | List()                        | Levels like Info, Warning, Error, Severe must be added here to enable |
+| dataLogTypes                  | List()                        | Types of logs must be added here, required only for DataLogs          |
+| timestampFormat               | TimeStampFormat.DATE_FORMAT_1 | TimeStamp format in FLogs log files                                   |
+| isDevelopmentDebuggingEnabled | false                         | To see development related logs in logcat                             
